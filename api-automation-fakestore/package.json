@@ -1,0 +1,22 @@
+{
+  "name": "api-automation-fakestore",
+  "version": "1.0.0",
+  "description": "FakeStore API automation suite using Postman, Newman, and HTML reports",
+  "main": "index.js",
+  "scripts": {
+    "test": "newman run postman/collection.json -e postman/environment.json -r cli,htmlextra --reporter-htmlextra-export reports/api-report.html"
+  },
+  "keywords": [
+    "qa",
+    "api-testing",
+    "postman",
+    "newman",
+    "automation"
+  ],
+  "author": "Tomiko Nowell",
+  "license": "MIT",
+  "devDependencies": {
+    "newman": "^5.3.2",
+    "newman-reporter-htmlextra": "^1.23.0"
+  }
+}
